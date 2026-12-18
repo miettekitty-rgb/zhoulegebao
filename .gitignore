@@ -1,0 +1,7 @@
+.DS_Store
+build/
+*.app/
+*.dmg
+*.zip
+周了个报-win32-x64/
+node_modules/
