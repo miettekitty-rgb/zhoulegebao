@@ -78,3 +78,5 @@
 - **macOS**：使用 `macos/main.swift` 构建应用，将根目录的 `index.html` 作为界面资源打包到 `Contents/Resources/`。
 - **Windows**：使用 Electron 打包，主进程入口为 `windows/main.js`。将根目录的 `index.html` 复制到 `resources/app/index.html`。
 - **发布**：`.gitignore` 已排除 `.app`、`.dmg`、`.zip` 和 `周了个报-win32-x64/` 等构建产物。发布时将分发包上传至 GitHub Releases。
+- <img width="1086" height="1448" alt="周了个报-推广海报" src="https://github.com/user-attachments/assets/51fc472b-b2d4-40af-a23a-9292beb82ca0" />
+
