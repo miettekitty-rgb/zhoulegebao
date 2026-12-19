@@ -18,6 +18,9 @@
 
 ### 📋 生成的周报长什么样？
 
+<img width="1908" height="1424" alt="Frame 1" src="https://github.com/user-attachments/assets/3aad33c0-1968-43d8-aabc-6acee77f07e6" />
+
+
 下面是一份示例，统计范围为周一至周日。
 
 > 本周共记录待办 4 项，已完成 3 项，完成率 75%。主要完成：首页移动端适配、修复登录超时问题、更新新手指南。仍在推进：整理用户访谈反馈。
