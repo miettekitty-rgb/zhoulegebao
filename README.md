@@ -18,8 +18,7 @@
 
 ### 📋 生成的周报长什么样？
 
-<img width="1908" height="1424" alt="Frame 1" src="https://github.com/user-attachments/assets/3aad33c0-1968-43d8-aabc-6acee77f07e6" />
-
+<img width="1908" height="1424" alt="周了个报" src="https://github.com/user-attachments/assets/b7a57dfc-b5e0-464d-85bb-d66ccf41e712" />
 
 下面是一份示例，统计范围为周一至周日。
 
