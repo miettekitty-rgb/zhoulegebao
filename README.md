@@ -1,7 +1,7 @@
 <div align="center">
   <img src="assets/icon.png" width="112" alt="周了个报应用图标">
   <h1>周了个报</h1>
-  <p><strong>每天勾掉几件事，周五就有一份周报初稿。</strong></p>
+  <p><strong>每天勾一勾，周报不用愁。</strong></p>
   <p>⏱️ 计时 · 🍅 倒计时 · 📅 日历待办 · 📝 便签 · 🗂️ 小记 · 📄 周报</p>
   <p>
     <a href="https://github.com/miettekitty-rgb/zhoulegebao/releases/download/v1.0.0/zhoulegebao-1.0.dmg">
@@ -168,4 +168,4 @@
 
 ---
 
-<p align="center"><sub>每天勾掉几件事，周五就有一份周报初稿。</sub></p>
+<p align="center"><sub>每天勾一勾，周报不用愁。</sub></p>
